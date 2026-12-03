@@ -357,7 +357,7 @@ a:hover {
     display: flex;
     align-items: center;
     color: var(--white);
-    margin-top: 70px;
+    margin-top: var(--header-h, 70px);
     position: relative;
     overflow: hidden;
 }
@@ -1083,6 +1083,71 @@ a:hover {
 @keyframes float {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-10px); }
+}
+
+/* ===== Header trên điện thoại & máy tính bảng: 2 hàng (logo + nút / menu) ===== */
+@media (max-width: 1023px) {
+    .header-container {
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 0.6rem 0 0;
+        row-gap: 0.25rem;
+    }
+
+    .logo {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .logo h1 {
+        font-size: clamp(1rem, 4.6vw, 1.5rem);
+        line-height: 1.25;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .header-actions {
+        gap: 0.5rem;
+        flex-shrink: 0;
+    }
+
+    .theme-toggle,
+    .lang-toggle {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+    }
+
+    /* Menu xuống hàng thứ 2, chiếm hết chiều ngang */
+    .nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+        border-top: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-list {
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-list li {
+        flex-shrink: 0;
+    }
+
+    .nav-link {
+        display: block;
+        font-size: 0.88rem;
+        white-space: nowrap;
+        padding: 0.7rem 0;
+    }
 }
 
 /* Responsive Design */

@@ -23,7 +23,7 @@ const translations = {
         'about': 'Giới Thiệu',
         'contact': 'Liên Hệ',
         'heroTitle': 'Thiết Kế Nội Thất Từ Tâm',
-        'heroSubtitle': 'Mỗi không gian đều có câu chuyện riêng. Tôi tạo ra những không gian sống phục vàng son và phong cách của bạn.',
+        'heroSubtitle': 'Mỗi không gian đều có câu chuyện riêng. Tôi tạo ra những không gian sống phục vng son và phong cách của bạn.',
         'projects': 'Dự án hoàn thành',
         'experience': 'Năm kinh nghiệm',
         'satisfied': 'Khách hàng hài lòng',
@@ -234,6 +234,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+// Giữ khoảng chừa cho header cố định đúng bằng chiều cao thật (header 1 hàng trên PC, 2 hàng trên điện thoại)
+(function syncHeaderHeight() {
+    if (!header) return;
+    const update = () => document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+    update();
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    if (window.ResizeObserver) new ResizeObserver(update).observe(header);
+})();
+
 // Header Scroll Effect
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
@@ -252,7 +262,7 @@ document.querySelectorAll('.nav-link').forEach(link => {
         
         if (targetElement) {
             window.scrollTo({
-                top: targetElement.offsetTop - 70,
+                top: targetElement.offsetTop - header.offsetHeight,
                 behavior: 'smooth'
             });
             
@@ -377,7 +387,7 @@ function runSearch() {
     // Cuộn xuống phần portfolio để xem kết quả
     const portfolioSection = document.getElementById('portfolio');
     if (portfolioSection) {
-        window.scrollTo({ top: portfolioSection.offsetTop - 70, behavior: 'smooth' });
+        window.scrollTo({ top: portfolioSection.offsetTop - header.offsetHeight, behavior: 'smooth' });
     }
 }
 
