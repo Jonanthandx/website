@@ -1,14 +1,14 @@
 {
-  "name": "sbshouse-website",
+  "name": "website",
   "version": "1.0.0",
-  "description": "Trang web bất động sản SBS House",
+  "description": "Trang web thiết kế nội thất",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
     "build": "node build.js"
   },
-  "keywords": ["bat-dong-san", "real-estate", "website"],
-  "author": "SBS House",
-  "license": "ISC",
+  "keywords": ["thiet-ke-noi-that", "interior-design", "website"],
+  "author": "Thiet ke noi that",
+  "license": "ABC",
   "dependencies": {}
 }
