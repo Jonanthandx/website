@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kiến trúc sư thiết kế nội thất chuyên nghiệp. Xem portfolio các công việc đã hoàn thành.">
+    <meta name="author" content="Kiến Trúc Sư Nội Thất">
+    <title>Nội Thất ABC - Thiết Kế Kiêm Trù | Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Contact Circles -->
+    <div class="floating-contacts">
+        <a href="https://facebook.com" target="_blank" class="contact-circle facebook" title="Facebook">
+            <span class="fb-text">f</span>
+        </a>
+        <a href="https://zalo.me" target="_blank" class="contact-circle zalo square" title="Zalo">
+            <span class="zalo-text">Zalo</span>
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Kiến Trúc Sư <span class="logo-highlight">Nội Thất</span></h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-key="home">Trang Chủ</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-key="portfolio">Portfolio</a></li>
+                    <li><a href="#about" class="nav-link" data-key="about">Giới Thiệu</a></li>
+                    <li><a href="#contact" class="nav-link" data-key="contact">Liên Hệ</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+                <button class="lang-toggle" id="langToggle" data-current="vi">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h2 class="hero-title" data-key="heroTitle">Thiết Kế Nội Thất Từ Tâm</h2>
+                <p class="hero-subtitle" data-key="heroSubtitle">Mỗi không gian đều có câu chuyện riêng. Tôi tạo ra những không gian sống phục vng son và phong cách của bạn.</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="Tìm kiếm thiết kế yêu thích..." class="search-input" id="searchInput" data-key="searchPlaceholder">
+                    <button class="search-btn" data-key="searchBtn">Tìm kiếm</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label" data-key="projects">Dự án hoàn thành</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label" data-key="experience">Năm kinh nghiệm</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label" data-key="satisfied">Khách hàng hài lòng</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-key="portfolioSection">Portfolio Thiết Kế</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="living">Phòng khách</button>
+                <button class="filter-btn" data-filter="bedroom">Phòng ngủ</button>
+                <button class="filter-btn" data-filter="kitchen">Bếp</button>
+                <button class="filter-btn" data-filter="office">Văn phòng</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1: Living Room -->
+                <div class="portfolio-item" data-category="living">
+                    <div class="portfolio-image">
+                        <img src="images/living-room-1.jpg" alt="Thiết kế phòng khách hiện đại" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="livingRoom">Phòng khách hiện đại</h3>
+                            <p><span data-key="livingRoomYear">2024 | </span><span data-key="livingRoomSize">45m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="livingRoom">Phòng khách hiện đại</h3>
+                        <p class="portfolio-desc" data-key="livingRoomDesc">Thiết kế phòng khách theo phong cách minimal hiện đại với nội thất tối giản nhưng chức năng.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Bedroom -->
+                <div class="portfolio-item" data-category="bedroom">
+                    <div class="portfolio-image">
+                        <img src="images/bedroom-1.jpg" alt="Phòng ngủ sang trọng" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="masterBedroom">Phòng ngủ sang trọng</h3>
+                            <p><span data-key="masterBedroomYear">2023 | </span><span data-key="masterBedroomSize">28m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="masterBedroom">Phòng ngủ sang trọng</h3>
+                        <p class="portfolio-desc" data-key="masterBedroomDesc">Phòng ngủ với bếp mini và kệ trang giày sang trọng, phù hợp gia đình trẻ.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Kitchen -->
+                <div class="portfolio-item" data-category="kitchen">
+                    <div class="portfolio-image">
+                        <img src="images/kitchen-1.jpg" alt="Bếp sạch sẽ" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="kitchen">Bếp sạch sẽ</h3>
+                            <p><span data-key="kitchenYear">2024 | </span><span data-key="kitchenSize">18m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="kitchen">Bếp sạch sẽ</h3>
+                        <p class="portfolio-desc" data-key="kitchenDesc">Bếp liền khối với vách ngăn bằng gỗ và hệ thống bố trí hợp lý.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Office -->
+                <div class="portfolio-item" data-category="office">
+                    <div class="portfolio-image">
+                        <img src="images/office-1.jpg" alt="Văn phòng tài chính" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="office">Văn phòng tài chính</h3>
+                            <p><span data-key="officeYear">2023 | </span><span data-key="officeSize">60m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="office">Văn phòng tài chính</h3>
+                        <p class="portfolio-desc" data-key="officeDesc">Không gian văn phòng với thiết kế chuyên nghiệp, tối ưu không gian và ánh sáng tự nhiên.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+
+                <!-- Project 5: Studio Living -->
+                <div class="portfolio-item" data-category="living">
+                    <div class="portfolio-image">
+                        <img src="images/living-room-2.jpg" alt="Studio apartment" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="studio">Studio apartment</h3>
+                            <p><span data-key="studioYear">2023 | </span><span data-key="studioSize">35m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="studio">Studio apartment</h3>
+                        <p class="portfolio-desc" data-key="studioDesc">Studio gấp đơn với thiết kế hoạt động liền mạch, tối ưu không gian sống phòng.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+
+                <!-- Project 6: Parent Bedroom -->
+                <div class="portfolio-item" data-category="bedroom">
+                    <div class="portfolio-image">
+                        <img src="images/bedroom-2.jpg" alt="Phòng ngủ bố mẹ" loading="lazy" onerror="this.style.opacity=0">
+                        <div class="portfolio-overlay">
+                            <h3 data-key="parentRoom">Phòng ngủ bố mẹ</h3>
+                            <p><span data-key="parentRoomYear">2024 | </span><span data-key="parentRoomSize">30m²</span></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title" data-key="parentRoom">Phòng ngủ bố mẹ</h3>
+                        <p class="portfolio-desc" data-key="parentRoomDesc">Phòng ngủ bố mẹ thiết kế thông thoáng, với khu vực giày phòng và kệ trang trọng.</p>
+                        <button class="portfolio-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="section-title" data-key="aboutSection">Giới Thiệu</h2>
+                <p class="about-text" data-key="aboutText1">Xin chào! Tôi là <strong>Kiến Trúc Sư Nội Thất ABC</strong>, chuyên viên về thiết kế nội thất với hơn 10 năm kinh nghiệm. Tôi tin rằng mỗi không gian sống đều có câu chuyện cá nhân mà tôi rất mong muốn khơi dậy.</p>
+                <p class="about-text" data-key="aboutText2">Với phương pháp thiết kế "Từ Tâm - Đến Trải Nghiệm", tôi luôn lắng nghe nhu cầu và phong cách sống của khách hàng. Mỗi dự án đều được phân tích kỹ lưỡng để tạo ra một không gian hoàn hảo, phục vụ nhu cầu thực tế và đem lại vẻ đẹp lâu dài.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></div>
+                        <h4 data-key="analyze">Phân tích nhu cầu</h4>
+                        <p data-key="analyzeDesc">Hiểu rõ phong cách và nhu cầu của khách hàng</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 10h7"/><path d="M14 10h7"/><path d="M10 10v11"/><path d="M14 3v7"/><path d="M10 14h4"/></svg></div>
+                        <h4 data-key="design">Thiết kế chuyên nghiệp</h4>
+                        <p data-key="designDesc">Bản thiết kế chi tiết, phác thảo 3D chính xác</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M14 6a6 6 0 0 1 6 6v3"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></svg></div>
+                        <h4 data-key="supervise">Giám sát thi công</h4>
+                        <p data-key="superviseDesc">Theo dõi chất lượng và tiến độ thi công</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+                        <h4 data-key="support">Hỗ trợ bảo trì</h4>
+                        <p data-key="supportDesc">Hỗ trợ sửa chữa và điều chỉnh sau khi hoàn thành</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/about.jpg" alt="Kiến trúc sư thiết kế nội thất" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-key="contactSection">Liên Hệ Với Tôi</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-key="contactItem1">Hotline</h3>
+                        <p>0912 345 678</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-key="contactItem2">Email</h3>
+                        <p>contact@abcinterior.vn</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-key="contactItem3">Địa Chỉ</h3>
+                        <p>TP. HCM - Quận 1, số 123 đường Trần Hưng Đạo</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-key="contactItem4">Giờ làm việc</h3>
+                        <p>Thứ 2 - Thứ 6: 8:00 - 18:00<br>
+                           Thứ 7 - Chủ Nhật: 9:00 - 17:00</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Họ và tên *" required class="form-input">
+                    <input type="email" placeholder="Email *" required class="form-input">
+                    <input type="tel" placeholder="Số điện thoại *" required class="form-input">
+                    <textarea placeholder="Lời nhắn của bạn..." rows="5" class="form-textarea"></textarea>
+                    <button type="submit" class="submit-btn" data-key="sendRequest">Gửi yêu cầu thiết kế</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <h3>Nội Thất <strong>ABC</strong></h3>
+                <p>🌟 Chuyên thiết kế nội thất từ Tâm đến Trải nghiệm</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-key="footerTitle1">Danh mục nhanh</h4>
+                <ul>
+                    <li><a href="#home" data-key="home">Trang Chủ</a></li>
+                    <li><a href="#portfolio" data-key="portfolio">Portfolio</a></li>
+                    <li><a href="#about" data-key="about">Giới Thiệu</a></li>
+                    <li><a href="#contact" data-key="contact">Liên Hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 data-key="follow">Theo dõi chúng tôi</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" class="social-item" data-key="facebook">Facebook</a>
+                    <a href="https://zalo.me" target="_blank" class="social-item" data-key="zalo">Zalo</a>
+                    <a href="https://instagram.com" target="_blank" class="social-item" data-key="instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-key="copyright">© 2024 Nội Thất ABC. Bản quyền thuộc về Kiến Trúc Sư Nội Thất.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

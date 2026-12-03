@@ -1,0 +1,14 @@
+{
+  "name": "sbshouse-website",
+  "version": "1.0.0",
+  "description": "Trang web bất động sản SBS House",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": ["bat-dong-san", "real-estate", "website"],
+  "author": "SBS House",
+  "license": "ISC",
+  "dependencies": {}
+}
