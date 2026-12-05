@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://localhost:3000/sitemap.xml
+Sitemap: https://abcinterior.vn/sitemap.xml
 
 User-agent: Googlebot
 Crawl-delay: 1

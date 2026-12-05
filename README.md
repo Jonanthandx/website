@@ -1,107 +1,113 @@
-# Website Thiết Kế Nội Thất ABC
+# Nội Thất ABC — Website Studio Thiết Kế Nội Thất
 
-Một website thiết kế nội thất hiện đại, responsive với giao diện tiếng Việt, thiết kế theo phong cách chuyên nghiệp.
+Website nhiều trang cho studio thiết kế nội thất **Nội Thất ABC**, xây dựng bằng HTML/CSS/JavaScript thuần và một server Node.js nhỏ để chạy thử. Giao diện theo tinh thần biên tập (editorial): nền nâu ô-liu ấm, chữ kem, wordmark sans đậm kết hợp serif mảnh.
 
-## ✨ Tính năng chính
+## ✨ Tính năng
 
-- **Responsive Design** - Tương thích với mọi thiết bị
-- **Dark/Light Mode** - Thay đổi giao diện theo sở thích
-- **Giao diện tiếng Việt** - Hoàn chỉnh bằng tiếng Việt
-- **Smooth Scrolling** - Trượt mượt mà giữa các phần
-- **Form liên hệ** - Thu thập thông tin khách hàng
-- **Portfolio Filter** - Lọc dự án theo danh mục
-- **Floating Contact Circles** - Liên hệ nhanh Facebook & Zalo
-- **Animated Properties** - Hiệu ứng thú vị khi cuộn trang
+- **Bốn trang hoàn chỉnh**: trang chủ, danh sách dự án, chi tiết dự án, giới thiệu.
+- **Dự án nổi bật Shanghai KTV** với trang chi tiết riêng và thư viện 7 ảnh.
+- **Lọc & tìm kiếm dự án** theo danh mục (`?cat=`) và từ khoá (`?q=`).
+- **Lightbox ảnh** trên trang chi tiết: điều hướng bằng phím ← →, đóng bằng Esc.
+- **Header trong suốt** trên hero, chuyển nền đặc khi cuộn, tự ẩn khi cuộn xuống và hiện lại khi cuộn lên; menu mobile toàn màn hình.
+- **Mega menu Dự án** khi rê chuột ở header: ảnh danh mục, tên nhóm và danh sách dự án (Nhà ở, Văn phòng, Khách sạn & giải trí), có chuyển ngôn ngữ Việt / Anh.
+- **Chuyển ngôn ngữ Việt / Anh** ở header, ghi nhớ lựa chọn bằng `localStorage`.
+- **Bong bóng liên hệ nổi** Facebook & Zalo ở góc phải màn hình.
+- **Overlay tìm kiếm** dùng chung trên mọi trang.
+- **Hiệu ứng reveal khi cuộn** và tôn trọng `prefers-reduced-motion`.
+- **Scroll scene ở trang Giới thiệu**: 3 ảnh phóng to, ảnh giữa phủ kín màn hình, chữ NỘI THẤT / ABC tách ra rồi thu gọn ngược lại khi cuộn lên.
+- **Form liên hệ & newsletter** phản hồi ngay trên trang, không dùng `alert`.
+- **Responsive** từ mobile đến màn hình rộng, không phụ thuộc framework.
 
 ## 🚀 Cách chạy
 
 ```bash
-# Clone hoặc chuyển đến thư mục dự án
 cd D:\Website
-
-# Cài đặt dependencies (nếu cần)
-npm install
-
-# Chạy server phát triển
 npm run dev
-# hoặc
-node server.js
-
-# Truy cập http://localhost:3000
+# mở http://localhost:3000
 ```
 
-## 📁 Cấu trúc thư mục
+Không cần `npm install` — dự án không có dependency runtime.
+
+## 🏗️ Build
+
+```bash
+npm run build
+```
+
+`build.js` xoá và tạo lại thư mục `dist/`, sau đó sao chép đệ quy:
+
+```
+index.html, styles.css, script.js, i18n.js, robots.txt, sitemap.xml, assets/, images/, pages/
+```
+
+## 📁 Cấu trúc
 
 ```
 D:\Website/
-├── index.html              # Trang HTML chính
-├── styles.css              # Các style CSS với dark/light mode
-├── script.js               # JavaScript cho theme toggle, language, portfolio filter
-├── server.js               # Server Node.js
-├── build.js                # Script build
-├── i18n.js                 # File dịch thuật (EN/VI)
-├── package.json            # Cấu hình dự án npm
-├── robots.txt              # Robot exclusion
-├── sitemap.xml             # Sitemap cho SEO
-├── README.md               # Hướng dẫn dự án
-├── assets/
-│   └── favicon.svg         # Icon trang web
-├── images/                 # Ảnh dự án portfolio
-│   ├── about.jpg
-│   ├── bedroom-1.jpg
-│   ├── bedroom-2.jpg
-│   ├── kitchen-1.jpg
-│   ├── living-room-1.jpg
-│   ├── living-room-2.jpg
-│   └── office-1.jpg
-├── dist/                   # Thư mục build output
-│   ├── index.html
-│   ├── styles.css
-│   ├── script.js
-│   └── README.md
-└── .git/                   # Thư mục git
+├── index.html                          # Trang chủ
+├── styles.css                          # Design system dùng chung
+├── script.js                           # Tương tác dùng chung
+├── server.js                           # Static server cho phát triển
+├── build.js                            # Build sang dist/
+├── package.json
+├── robots.txt
+├── sitemap.xml
+├── README.md
+├── assets/                             # Logo, favicon dùng chung
+│   ├── favicon.svg
+│   ├── facebook.png
+│   └── zalo.png
+├── images/
+│   └── about.png                       # Chân dung nhà sáng lập
+├── pages/
+│   ├── projects/index.html             # Danh sách dự án
+│   ├── about/index.html                # Giới thiệu studio
+│   └── project/                        # Mỗi dự án một thư mục ảnh riêng
+│       ├── ShanghaiKTV/
+│       │   ├── index.html              # Chi tiết dự án
+│       │   └── 1.jpg … 7.jpg
+│       ├── ModernLivingRoom/1.jpg
+│       ├── LuxuryBedroom/1.jpg
+│       ├── StudioApartment/1.jpg
+│       ├── ParentsBedroom/1.jpg
+│       ├── OpenKitchen/1.jpg
+│       └── FinancialOffice/1.jpg
+└── dist/                               # Kết quả build
 ```
 
-## 🎨 Giao diện chính
+## 🎨 Design system
 
-Trang web gồm các phần chính:
-- **Header** - Thanh điều hướng cố định với logo "Kiến Trúc Sư Nội Thất"
-- **Hero Section** - Banner chính "Thiết kế nội thất từ tâm" với thống kê dự án
-- **Portfolio Section** - Dự án thiết kế với filter (Phòng khách, Phòng ngủ, Bếp, Văn phòng)
-- **About Section** - Thông tin về kiến trúc sư và quy trình thiết kế
-- **Contact Section** - Form liên hệ với thông tin công ty
-- **Footer** - Thông tin công ty, danh mục nhanh, liên hệ xã hội
+Các token chính nằm trong `:root` của `styles.css`:
 
-## 🛠️ Công nghệ sử dụng
+| Token | Giá trị | Dùng cho |
+| --- | --- | --- |
+| `--bg` | `#362000` | Nền chính |
+| `--bg-black` | `#0b0c0d` | Footer & section tối |
+| `--cream` | `#ffe9c8` | Wordmark, nhãn, link nhấn |
+| `--ink` | `#f3ecdf` | Chữ chính |
+| `--ink-soft` | `#d8cdbb` | Chữ phụ |
+| `--muted` | `#b5a894` | Metadata |
+| `--font-sans` | Archivo | Wordmark, tiêu đề, nhãn |
+| `--font-serif` | EB Garamond | Nội dung, điều hướng, link italic |
 
-- HTML5 - Cấu trúc trang web
-- CSS3 - Giao diện và responsive với CSS Variables
-- JavaScript (ES6+) - Tương tác, theme toggle, portfolio filter
-- Google Fonts - Font chữ Roboto và Playfair Display
-- Node.js - Server phát triển
-- GitHub Pages - Triển khai website
+Muốn đổi tông màu, chỉ cần sửa các biến này — toàn bộ site sẽ theo.
 
-## 📱 Responsive breakpoints
+## 📱 Breakpoints
 
-- Mobile: < 768px
-- Tablet: 768px - 1024px
-- Desktop: > 1024px
+- `≤ 1100px` — thu gọn khoảng cách, ẩn email trên header
+- `≤ 900px` — chuyển sang menu mobile, xếp dọc các khối lớn
+- `≤ 600px` — tinh chỉnh typography và lưới ảnh
 
-## 🔧 Tùy chỉnh
+## 🧩 Ghi chú kỹ thuật
 
-Để thay đổi màu sắc, chỉnh sửa các biến CSS trong `:root`:
-- `--primary-color` - Màu chính (#fbbf24 vàng)
-- `--secondary-color` - Màu phụ
-- `--accent-color` - Màu nhấn mạnh xanh lục
-- `--dark-color` - Màu chuyển đổi cho dark mode
+- Mọi trang dùng chung `styles.css`, `script.js` và `i18n.js`; đường dẫn được viết tương đối theo độ sâu thư mục.
+- `i18n.js` chứa từ điển Việt → Anh, khoá là chính chuỗi tiếng Việt trong trang; `script.js` duyệt text node và thuộc tính để dịch, không cần gắn `data-i18n` thủ công.
+- `server.js` tự phục vụ `index.html` khi truy cập một thư mục, nên `/pages/project/ShanghaiKTV/` hoạt động trực tiếp.
+- Trang chi tiết đánh dấu ảnh bằng `data-lightbox`; thư viện tự sinh số thứ tự và hỗ trợ bàn phím.
+- Bộ lọc dự án hoạt động cả khi mở file trực tiếp (`file://`) nhờ xử lý lỗi `history.replaceState`.
 
-## 🌗 Dark/Light Mode
+## 📞 Liên hệ
 
-- Nhấn biểu tượng 🌙/☀️ ở góc phải để chuyển đổi chế độ
-- Tự động lưu trạng thái vào localStorage
-
-## 📞 Bối cảnh xã hội
-
-- Liên hệ nhanh Facebook (vòng tròn xanh) với chữ "f" trắng
-- Liên hệ nhanh Zalo (vuông xanh) với chữ "ZALO" trắng
-- Vị trí góc dưới bên phải màn hình
+- Email: contact@abcinterior.vn
+- Hotline: 0912 345 678
+- Địa chỉ: 123 Trần Hưng Đạo, Quận 1, TP. Hồ Chí Minh
